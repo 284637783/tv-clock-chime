@@ -1,0 +1,16 @@
+# 默认按文本处理，仓库内统一用 LF
+* text=auto eol=lf
+
+# Windows 批处理与 PowerShell 脚本保留 CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制
+*.apk binary
+*.mp3 binary
+*.png binary
+*.jpg binary
+*.jks binary
+*.zip binary
+*.idsig binary
