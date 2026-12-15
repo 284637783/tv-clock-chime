@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF0E1319</color>
+    <color name="text_primary">#FFECEFF3</color>
+    <color name="text_secondary">#FFA3AEBC</color>
+    <color name="accent">#FFFF7A29</color>
+    <color name="btn_normal">#FF1C242E</color>
+    <color name="btn_stroke">#FF3A4451</color>
+    <color name="btn_text_focused">#FF12171D</color>
+    <color name="btn_text_normal">#FFD5DCE5</color>
+    <color name="icon_bg">#FF16202B</color>
+</resources>

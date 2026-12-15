@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">电视报时</string>
+    <string name="value_on">开</string>
+    <string name="value_off">关</string>
+    <string name="section_settings">报时设置</string>
+    <string name="section_actions">工具</string>
+    <string name="label_enabled">报时总开关</string>
+    <string name="label_interval">报时间隔</string>
+    <string name="label_seconds">显示时长</string>
+    <string name="label_only_off">仅在息屏时报时</string>
+    <string name="label_speak">语音报时</string>
+    <string name="label_restart">重新开始报时</string>
+    <string name="label_quiet_enabled">免打扰总开关</string>
+    <string name="label_quiet">免打扰时段</string>
+    <string name="label_chime_volume">报时音量</string>
+    <string name="label_speech_rate">报时语速</string>
+    <string name="label_sound_settings">电视音量设置</string>
+    <string name="label_tts_engine">语音引擎</string>
+    <string name="label_chime_sound">报时提示音</string>
+    <string name="label_show_display">报时显示画面</string>
+    <string name="label_time_format">语音报时制式</string>
+    <string name="label_test_voice">测试报时</string>
+    <string name="label_autostart">自启动/后台保活</string>
+    <string name="label_self_test">唤醒自测（60 秒）</string>
+    <string name="label_test">立即试一次</string>
+    <string name="label_permission">权限与授权</string>
+    <string name="label_display">电视显示设置（熄屏时间）</string>
+    <string name="label_stop">停止报时服务</string>
+    <string name="hint">提示：报时画面播完后，电视会回到小米桌面并保持点亮（桌面右上角一直显示当前时间）。想让它立刻黑回待机，按一下遥控器电源键（短按＝息屏）。
+
+        重要：想让电视自己报时间，请用"息屏"，不要用"关机"！
+        · 短按电源键 = 息屏（系统在线）：本应用到点会自己点亮屏幕、显示时间并语音报时。
+        · 长按电源键菜单里选"关机" = 系统完全离线：任何应用都无法工作，连电视自带闹钟和小爱同学都不会响，这时不可能显示时间。</string>
+</resources>

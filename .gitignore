@@ -1,0 +1,24 @@
+# ---- 构建产物（每次编译都会重新生成）----
+build/
+dist/*.idsig
+
+# ---- 本地工具链（约 1.2 GB，用 scripts 重新下载即可）----
+tools/android-sdk/
+tools/jdk17/
+tools/jdk17.zip
+tools/jdk-tmp/
+tools/sdk-tmp/
+tools/sdk-dl/
+
+# ---- 签名密钥：不公开（自己用 tools/ 下脚本生成新的即可）----
+tools/tvclock.jks
+
+# ---- 真机调试截图（仅本地留档）----
+diagnostics/
+
+# ---- 临时文件 ----
+.aosp/
+*.log
+*.tmp
+Thumbs.db
+desktop.ini

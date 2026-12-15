@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="28dp"
+    android:paddingRight="28dp"
+    android:paddingTop="20dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="报时间隔（分钟）"
+        android:textColor="@color/text_secondary"
+        android:textSize="20sp" />
+
+    <NumberPicker
+        android:id="@+id/npInterval"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnPreset15"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_bg"
+            android:focusable="true"
+            android:text="15 分"
+            android:textAllCaps="false"
+            android:textColor="@color/btn_text"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnPreset30"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_bg"
+            android:focusable="true"
+            android:text="30 分"
+            android:textAllCaps="false"
+            android:textColor="@color/btn_text"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnPreset60"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_bg"
+            android:focusable="true"
+            android:text="1 小时"
+            android:textAllCaps="false"
+            android:textColor="@color/btn_text"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnPreset120"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/btn_bg"
+            android:focusable="true"
+            android:text="2 小时"
+            android:textAllCaps="false"
+            android:textColor="@color/btn_text"
+            android:textSize="20sp" />
+    </LinearLayout>
+</LinearLayout>
